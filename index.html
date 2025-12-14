@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SenviFlow</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-out',
+              'slide-right': 'slideRightIn 0.8s ease-out forwards',
+              'element': 'fadeSlideIn 0.8s ease-out forwards',
+              'testimonial': 'testimonialIn 0.8s ease-out forwards',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              slideRightIn: {
+                '0%': { opacity: '0', filter: 'blur(10px)', transform: 'translateX(-20px)' },
+                '100%': { opacity: '1', filter: 'blur(0px)', transform: 'translateX(0px)' },
+              },
+              fadeSlideIn: {
+                '0%': { opacity: '0', filter: 'blur(10px)', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', filter: 'blur(0px)', transform: 'translateY(0px)' },
+              },
+              testimonialIn: {
+                '0%': { opacity: '0', filter: 'blur(10px)', transform: 'translateY(20px) scale(0.95)' },
+                '100%': { opacity: '1', filter: 'blur(0px)', transform: 'translateY(0px) scale(1)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      /* Custom scrollbar for webkit */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #888; 
+        border-radius: 3px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #555; 
+      }
+      
+      /* Animation Delays */
+      .animate-delay-100 { animation-delay: 100ms; opacity: 0; }
+      .animate-delay-200 { animation-delay: 200ms; opacity: 0; }
+      .animate-delay-300 { animation-delay: 300ms; opacity: 0; }
+      .animate-delay-400 { animation-delay: 400ms; opacity: 0; }
+      .animate-delay-500 { animation-delay: 500ms; opacity: 0; }
+      .animate-delay-600 { animation-delay: 600ms; opacity: 0; }
+      .animate-delay-700 { animation-delay: 700ms; opacity: 0; }
+      .animate-delay-800 { animation-delay: 800ms; opacity: 0; }
+      .animate-delay-900 { animation-delay: 900ms; opacity: 0; }
+      .animate-delay-1000 { animation-delay: 1000ms; opacity: 0; }
+      .animate-delay-1200 { animation-delay: 1200ms; opacity: 0; }
+      .animate-delay-1400 { animation-delay: 1400ms; opacity: 0; }
+      
+      .custom-checkbox {
+        accent-color: #6366f1;
+        width: 16px;
+        height: 16px;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.561.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
